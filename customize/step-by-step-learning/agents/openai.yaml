@@ -1,0 +1,6 @@
+interface:
+  display_name: "渐进式实战教学"
+  short_description: "先调整学习路线，再逐步完成实战演示，最后复盘 MVP 与生产方案"
+  default_prompt: "使用 $step-by-step-learning 带我学习一项技术，先列出可调整的步骤，等我确认后再开始实操。"
+policy:
+  allow_implicit_invocation: false

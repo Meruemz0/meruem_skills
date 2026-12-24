@@ -1,0 +1,5 @@
+learning-notes/
+.env
+.env.*
+__pycache__/
+.venv/
