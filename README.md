@@ -17,6 +17,12 @@ $step-by-step-learning
 
 可以说「合并第 1、2 步」「下一步」「展开学习 X」「返回主线」。说「结束学习」时，公开版默认将完整教学步骤保存到当前项目的 `learning-notes/<技术名>.md`，也可以指定其他目录。查看 [MinerU 教学示例](customize/step-by-step-learning/references/few-shot-examples.md)。
 
+| 第三方 Skill | 用途 |
+| --- | --- |
+| [to-spec](third-party/to-spec/SKILL.md) | 将已讨论的需求、实现和测试决策整理成规格说明，按项目配置发布到 Issue 跟踪系统。 |
+
+使用 `$to-spec` 前，请确认项目已配置 Issue 跟踪系统和标签。原版指令提到的 [setup-matt-pocock-skills](https://github.com/vinvcn/mattpocock-skills-zh-CN/tree/main/skills/engineering/setup-matt-pocock-skills) 未随本仓库提供。若只想生成本地草稿，请明确要求「只写 Markdown，不发布 Issue」。
+
 ## Model-invoked · 可自动选用，也可以手动调用
 
 | 第三方 Skill | 用途 |
