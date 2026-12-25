@@ -21,7 +21,10 @@ $step-by-step-learning
 | --- | --- |
 | [grill-me](third-party/grill-me/SKILL.md) | 通过持续追问，发现计划或设计中尚未想清楚的问题。 |
 | [grill-with-docs](third-party/grill-with-docs/SKILL.md) | 在追问过程中记录领域术语和架构决策。 |
+| [handoff](third-party/handoff/SKILL.md) | 将工作进度、关键决策和后续任务整理为新会话可用的临时交接文档。 |
 | [improve-codebase-architecture](third-party/improve-codebase-architecture/SKILL.md) | 扫描代码库并生成 HTML 报告，帮助选择值得重构的模块。 |
+| [loop-me](third-party/loop-me/SKILL.md) | **实验性**。通过访谈梳理重复工作，生成可供实现的工作流规格。 |
+| [setup-matt-pocock-skills](third-party/setup-matt-pocock-skills/SKILL.md) | 为项目配置 Issue 跟踪方式、领域文档和适用的分类标签。 |
 | [to-spec](third-party/to-spec/SKILL.md) | 将已讨论的需求、实现和测试决策整理成规格说明，按项目配置发布到 Issue 跟踪系统。 |
 | [to-tickets](third-party/to-tickets/SKILL.md) | 把需求拆成可以独立验证的开发任务，标明任务间的依赖。 |
 | [wayfinder](third-party/wayfinder/SKILL.md) | 梳理大型项目中待解决的决策，记录依赖和已确定的方案。 |
@@ -35,6 +38,9 @@ $step-by-step-learning
 | [code-review](third-party/code-review/SKILL.md) | 按项目规范与需求审查代码变更。 |
 | [codebase-design](third-party/codebase-design/SKILL.md) | 设计模块接口与测试边界，用简单的接口封装复杂逻辑。 |
 | [diagnosing-bugs](third-party/diagnosing-bugs/SKILL.md) | 复现、定位并验证复杂缺陷和性能回退。 |
+| [domain-modeling](third-party/domain-modeling/SKILL.md) | 统一项目术语，维护领域词汇表和架构决策记录。 |
+| [grilling](third-party/grilling/SKILL.md) | 分轮追问设计问题，给出建议并根据回答继续梳理决策。 |
+| [prototype](third-party/prototype/SKILL.md) | 用可交互的单文件 HTML 验证业务逻辑，或在同一页面切换多套 UI 方案。 |
 | [research](third-party/research/SKILL.md) | 查阅官方文档、源码等一手资料，生成附来源的 Markdown 调研报告。 |
 | [tdd](third-party/tdd/SKILL.md) | 用测试驱动开发，依次完成失败测试、实现和重构。 |
 
@@ -50,11 +56,12 @@ git clone https://github.com/Meruemz0/meruem_skills.git
 
 ### 配套 Skill
 
-部分第三方 Skill 会调用其他 Skill。除本仓库已有的 `codebase-design` 外，下列链接指向上游仓库，按需另行安装。
+下列配套目录已收录在 `third-party/`。手动复制时，请一并复制需要的目录。
 
-- `grill-me` 需要 [grilling](https://github.com/vinvcn/mattpocock-skills-zh-CN/tree/main/skills/productivity/grilling)，`grill-with-docs` 还需要 [domain-modeling](https://github.com/vinvcn/mattpocock-skills-zh-CN/tree/main/skills/engineering/domain-modeling)。
-- `improve-codebase-architecture` 需要 [codebase-design](third-party/codebase-design/SKILL.md)。它和 `wayfinder` 的追问与文档维护环节也会用到 `grilling` 和 `domain-modeling`。
-- 如果项目尚未配置 Issue 跟踪方式、标签和领域文档，可参考 [setup-matt-pocock-skills](https://github.com/vinvcn/mattpocock-skills-zh-CN/tree/main/skills/engineering/setup-matt-pocock-skills)。
+- `grill-me` 和 `loop-me` 使用 `grilling`。`grill-with-docs` 同时使用 `grilling` 和 `domain-modeling`。
+- `improve-codebase-architecture` 使用 `codebase-design`、`grilling` 和 `domain-modeling`。`tdd` 也会参考 `codebase-design`。
+- `wayfinder` 按决策类型使用 `grilling`、`domain-modeling`、`research` 和 `prototype`。
+- 首次在项目中使用 `code-review`、`to-spec`、`to-tickets` 或 `wayfinder` 时，如缺少项目配置，请手动运行 `$setup-matt-pocock-skills`。其中的标签配置仅在另装可选的 `triage` 时启用。
 
 ## 来源与许可
 
